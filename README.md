@@ -1,5 +1,13 @@
-𝓑𝓵𝓮𝔂𝓴𝓴𝓮'𝓼 𝓯𝓻𝓸𝓷𝓽 𝓹𝓻𝓸𝓯𝓲𝓵𝓮 𝓹𝓪𝓰𝓮 ^_^
+  𝓑𝓵𝓮𝔂𝓴𝓴𝓮'𝓼 𝓯𝓻𝓸𝓷𝓽 𝓹𝓻𝓸𝓯𝓲𝓵𝓮 𝓹𝓪𝓰𝓮 ^_^
 
+
+
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31apxzldmrze7nku6kqgeyetn2rm&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31apxzldmrze7nku6kqgeyetn2rm&cover_image=true&theme=default&show_offline=false&background_color=6d3a98&interchange=false&profanity=false&hide_remaster=false&bar_color=9f66f5">
+  </a>
+</p>
 🌙💜𝓟𝓸𝓷𝔂 𝓣𝓸𝔀𝓷'𝓼 𝓒𝓱𝓲𝓲-𝓬𝓱𝓲𝓲 𝓗𝓪𝔃𝓪𝓶𝓪𝓭𝓪 <3💜🌙 (I love my OC so much, my beloved daughter)
 
 <img width="500" height="281" alt="Flor de Cerejeira" src="https://github.com/user-attachments/assets/be762b80-d904-4f46-a4dd-fdcef454b802" />
