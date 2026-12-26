@@ -6,4 +6,4 @@
                                ⋆.˚ ★—She loves Tekken 8
                                ───⟢⊱  ۫ ׅ ♡She loves Stardew Valley
                                ⋆.˚ ★— She loves purple
-<img width="900" height="300" alt="853713673111741339" src="https://github.com/user-attachments/assets/f09f1d9d-82be-4b33-8ab7-42591306510b" />
+<img width="900" height="400" alt="853713673111741339" src="https://github.com/user-attachments/assets/f09f1d9d-82be-4b33-8ab7-42591306510b" />
